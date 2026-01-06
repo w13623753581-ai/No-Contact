@@ -1,0 +1,20 @@
+{
+  "name": "nocontact-guardian-desktop",
+  "version": "0.1.0",
+  "description": "断联守护者 - Windows 桌面版",
+  "main": "dist/index.html",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "update": "tauri update"
+  },
+  "keywords": ["tauri", "desktop", "nocontact", "guardian"],
+  "author": "NoContact Guardian",
+  "license": "MIT",
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

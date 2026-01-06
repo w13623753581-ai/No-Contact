@@ -1,0 +1,81 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  startDate DateTime @default(now())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  hurts        Hurt[]
+  fantasies    Fantasy[]
+  moodEntries  MoodEntry[]
+  achievements Achievement[]
+  impulses     Impulse[]
+  settings     Settings?
+}
+
+model Hurt {
+  id          String   @id @default(cuid())
+  description String
+  type        String
+  severity    Int
+  date        DateTime?
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+}
+
+model Fantasy {
+  id       String @id @default(cuid())
+  pattern  String
+  rebuttal String
+  userId   String
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model MoodEntry {
+  id           String   @id @default(cuid())
+  moodScore    Int
+  impulseCount Int      @default(0)
+  thoughts     String?
+  date         DateTime @default(now())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Achievement {
+  id        String   @id @default(cuid())
+  name      String
+  days      Int
+  unlockedAt DateTime @default(now())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Impulse {
+  id        String   @id @default(cuid())
+  trigger   String
+  intensity Int
+  resolved  Boolean  @default(false)
+  date      DateTime @default(now())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Settings {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reminderTimes String  @default("[\"22:00\",\"02:00\"]")
+  enableVoice  Boolean  @default(true)
+  enablePush   Boolean  @default(true)
+  strictMode   Boolean  @default(true)
+  lastRead     DateTime?
+}

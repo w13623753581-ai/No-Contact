@@ -1,0 +1,15 @@
+[target.armv7a-linux-androideabi]
+linker = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\armv7a-linux-androideabi21-clang.cmd"
+
+[target.aarch64-linux-android]
+linker = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\aarch64-linux-android21-clang.cmd"
+
+[target.i686-linux-android]
+linker = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\i686-linux-android21-clang.cmd"
+
+[target.x86_64-linux-android]
+linker = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\x86_64-linux-android21-clang.cmd"
+
+[env]
+ANDROID_NDK_HOME = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066"
+ANDROID_SDK_ROOT = "C:\\Users\\wang\\AppData\\Local\\Android\\Sdk"

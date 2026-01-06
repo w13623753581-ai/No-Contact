@@ -1,0 +1,30 @@
+{
+  "name": "nocontact-guardian-mobile",
+  "version": "0.1.0",
+  "description": "断联守护者 - Android 移动版",
+  "scripts": {
+    "dev": "cap run android",
+    "build": "npm run build && cap sync android",
+    "build:apk": "npm run build:android && echo \"APK 生成在 mobile/android/app/build/outputs/apk/debug/\"",
+    "build:android": "cd mobile/android && ./gradlew assembleDebug",
+    "build:release": "cd mobile/android && ./gradlew assembleRelease",
+    "open:android": "cap open android",
+    "sync": "cap sync android"
+  },
+  "keywords": ["capacitor", "android", "mobile", "nocontact", "guardian"],
+  "author": "NoContact Guardian",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/haptics": "^6.0.0",
+    "@capacitor/keyboard": "^6.0.0",
+    "@capacitor/preferences": "^6.0.0",
+    "@capacitor/push-notifications": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

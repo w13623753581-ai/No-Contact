@@ -1,0 +1,86 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.example
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# Build artifacts
+dist/
+build/
+.apk
+*.apk
+*.aab
+
+# Local paths and personal config
+**/desktop/local.properties
+**/local.properties
+*.local
+
+# Sensitive deployment files (delete these before committing)
+**/Android打包指南.md
+**/部署指南.md
+**/*部署*.md
+**/*打包*.md
+
+# OS files
+Thumbs.db
+
+# Project-specific sensitive files
+**/.trae/
+**/no-contact-guardian-temp/
+**/no_contact_guardian/
+**/jjyb-config*.json
+
+# Backup and archive files
+*.tar
+*.tar.gz
+*.zip
+**/*备份*.md

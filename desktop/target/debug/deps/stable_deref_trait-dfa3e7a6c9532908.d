@@ -1,0 +1,7 @@
+D:\360MoveData\Users\wang\Desktop\No Contact\no-contact-guardian-web\desktop\target\debug\deps\stable_deref_trait-dfa3e7a6c9532908.d: C:\Users\wang\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\stable_deref_trait-1.2.1\src\lib.rs
+
+D:\360MoveData\Users\wang\Desktop\No Contact\no-contact-guardian-web\desktop\target\debug\deps\libstable_deref_trait-dfa3e7a6c9532908.rlib: C:\Users\wang\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\stable_deref_trait-1.2.1\src\lib.rs
+
+D:\360MoveData\Users\wang\Desktop\No Contact\no-contact-guardian-web\desktop\target\debug\deps\libstable_deref_trait-dfa3e7a6c9532908.rmeta: C:\Users\wang\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\stable_deref_trait-1.2.1\src\lib.rs
+
+C:\Users\wang\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\stable_deref_trait-1.2.1\src\lib.rs:
